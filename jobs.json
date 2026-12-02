@@ -1,0 +1,14 @@
+[
+  {
+    "title": "AI产品实习生",
+    "description": "要求熟悉Python、Git和大模型API"
+  },
+  {
+    "title": "AI应用开发实习生",
+    "description": "熟悉Python和FastAPI，具备产品思维"
+  },
+  {
+    "title":"算法工程师",
+    "description":"熟悉使用java等编程软件，学会自己搭建一个库"
+  }
+]
